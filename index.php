@@ -147,7 +147,7 @@
 										</li>
 										<li><span class="semi-bold"> 2023 - 2024</span> : Développeur Fullstack dans une entreprise de médias</li>
 										<li><span class="semi-bold"> 2025 - 2026</span> : Obtention d'une Licence professionnelle « mention métiers de l'informatique : conception, développement et test de logiciels » (Bac +3) et stage de 3 mois</li>
-										<li><span class="semi-bold"> 2026 - 2028</span> : Préparation d'un Mastère professionnel « Manager en architecture et applications logicielles des SI » (Bac +5) en alternance </li>
+										<li><span class="semi-bold"> 2026 - 2028</span> : Préparation d'un Mastère professionnel en ingénierie logiciel (Bac +5) en alternance dans l'entreprise <strong><a href="https://www.adis-assurances.com" target="_blank">ADIS</strong></a>, filiale d'AXA France.</li>
 									</ul>
 
 									<p>Je continue de me perfectionner et de mettre en oeuvre mes acquis à travers des 
