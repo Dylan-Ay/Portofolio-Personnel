@@ -1281,7 +1281,7 @@
 	  		<img src="icones/back-to-top.svg" alt="icone retour haut de page">
 		</button>
 		<script src="https://unpkg.com/embla-carousel/embla-carousel.umd.js"></script>
-		<script src="bootstrap.bundle.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
 		<script src="https://code.jquery.com/jquery-3.6.0.slim.min.js" integrity="sha256-u7e5khyithlIdTpu22PHhENmPcRdFiHRjhAuHcs05RI=" crossorigin="anonymous"></script>
 		<script src="website.js"></script>
 		<script src="emblaCarousel.js"></script>
